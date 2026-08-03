@@ -134,8 +134,8 @@
 | NLP | ⭐⭐⭐⭐☆ | Transformers, LLMs, Text Processing |
 | Data Analytics | ⭐⭐⭐⭐☆ | Pandas, NumPy, Matplotlib |
 | Computer Vision | ⭐⭐⭐☆☆ | OpenCV, CNN |
-| Backend AI APIs | ⭐⭐⭐⭐☆ | Flask REST APIs |
-| Database | ⭐⭐⭐⭐☆ | MySQL |
+| Backend AI APIs | ⭐⭐⭐☆☆ | Flask REST APIs |
+| Database | ⭐⭐⭐☆☆ | MySQL |
 | Cloud | ⭐⭐⭐☆☆ | GitHub, Docker Basics |
 
 ---
