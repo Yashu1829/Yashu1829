@@ -480,8 +480,3 @@ open_to:
 
 </div>
 
-
-
-
-
-LeetCode: https://leetcode.com/u/Yashwanth418/
