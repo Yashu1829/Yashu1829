@@ -328,7 +328,7 @@ An IoT-based smart RC vehicle with Bluetooth control and autonomous obstacle det
 
 | Achievement | Details |
 |-------------|---------|
-| 🎓 CGPA | **8.23 / 10** |
+| 🎓 CGPA | **8.33 / 10** |
 | 🤖 AI Projects | 4+ Completed Projects |
 | 💻 Programming | Python, C, SQL |
 | 🌐 Full Stack | Flask, Django, HTML, CSS |
