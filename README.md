@@ -213,6 +213,8 @@ NyayaRakshak is an AI-powered legal assistance platform designed to help Indian 
 
 </details>
 
+---
+
 <details open>
 <summary><h2>🛡️ AI Cyber Shield — AI Powered Cyber Security Assistant</h2></summary>
 
