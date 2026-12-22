@@ -1,6 +1,6 @@
 \<div align="center">
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=230&color=0:09090F,35:312E81,70:6D28D9,100\:A78BFA&text=YASHWANTH%20CHANDA&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%26%20MACHINE%20LEARNING%20%7C%20SOFTWARE%20DEVELOPMENT&descSize=15&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=230\&color=0:09090F,35:312E81,70:6D28D9,100\:A78BFA\&text=YASHWANTH%20CHANDA\&fontSize=46\&fontColor=FFFFFF\&fontAlignY=38\&desc=AI%20%26%20MACHINE%20LEARNING%20%7C%20SOFTWARE%20DEVELOPMENT\&descSize=15\&descAlignY=58\&animation=fadeIn)"/>
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=230&color=0:09090F,35:312E81,70:6D28D9,100\:A78BFA&text=YASHWANTH%20CHANDA&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%26%20MACHINE%20LEARNING%20%7C%20SOFTWARE%20DEVELOPMENT&descSize=15&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=230\&color=0:09090F,35:312E81,70:6D28D9,100\:A78BFA\&text=YASHWANTH%20CHANDA\&fontSize=46\&fontColor=FFFFFF\&fontAlignY=38\&desc=AI%20%26%20MACHINE%20LEARNING%20%7C%20SOFTWARE%20DEVELOPMENT\&descSize=15\&descAlignY=58\&animation=fadeIn)" />
 
 \<br/>
 
@@ -20,8 +20,6 @@
 
 ## `01` — About Me
 
-\<img align="right" width="280" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Yashu1829&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117](https://github-readme-stats.vercel.app/api/top-langs/?username=Yashu1829\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117)"/>
-
 I'm an **Artificial Intelligence and Machine Learning engineering student** at New Horizon College of Engineering, Bengaluru.
 
 I enjoy building intelligent applications that combine AI models, backend systems, APIs, and modern web technologies.
@@ -35,43 +33,31 @@ My primary interests are Generative AI, Retrieval-Augmented Generation, Machine 
 - 🔍 Interested in practical AI engineering and problem-solving
 - 🚀 Continuously learning and building real-world projects
 
-\<br clear="right"/>
-
 ---
 
 ## `02` — Technical Arsenal
 
 ### Programming Languages
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=python,c,js,html,css,mysql&theme=dark](https://skillicons.dev/icons?i=python,c,js,html,css,mysql\&theme=dark)"/>
-\</p>
+\<p> \<img src="[https://skillicons.dev/icons?i=python,c,js,html,css,mysql&theme=dark](https://skillicons.dev/icons?i=python,c,js,html,css,mysql\&theme=dark)"/> \</p>
 
 ### Frameworks & Development
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=react,django,flask,fastapi,nodejs&theme=dark](https://skillicons.dev/icons?i=react,django,flask,fastapi,nodejs\&theme=dark)"/>
-\</p>
+\<p> \<img src="[https://skillicons.dev/icons?i=react,django,flask,fastapi,nodejs&theme=dark](https://skillicons.dev/icons?i=react,django,flask,fastapi,nodejs\&theme=dark)"/> \</p>
 
 ### AI / ML & Data Science
 
-\<p>
-\<img src="[https://img.shields.io/badge/Machine%20Learning-7C3AED?style=for-the-badge](https://img.shields.io/badge/Machine%20Learning-7C3AED?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/Deep%20Learning-6D28D9?style=for-the-badge](https://img.shields.io/badge/Deep%20Learning-6D28D9?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/Generative%20AI-8B5CF6?style=for-the-badge](https://img.shields.io/badge/Generative%20AI-8B5CF6?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/RAG-4338CA?style=for-the-badge](https://img.shields.io/badge/RAG-4338CA?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/NLP-5B21B6?style=for-the-badge](https://img.shields.io/badge/NLP-5B21B6?style=for-the-badge)"/>
-\</p>
+\<p> \<img src="[https://img.shields.io/badge/Machine%20Learning-7C3AED?style=for-the-badge](https://img.shields.io/badge/Machine%20Learning-7C3AED?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Deep%20Learning-6D28D9?style=for-the-badge](https://img.shields.io/badge/Deep%20Learning-6D28D9?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Generative%20AI-8B5CF6?style=for-the-badge](https://img.shields.io/badge/Generative%20AI-8B5CF6?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/RAG-4338CA?style=for-the-badge](https://img.shields.io/badge/RAG-4338CA?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/NLP-5B21B6?style=for-the-badge](https://img.shields.io/badge/NLP-5B21B6?style=for-the-badge)"/> \</p>
 
 ### Libraries, Databases & Tools
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv,git,github,vscode,sqlite&theme=dark](https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv,git,github,vscode,sqlite\&theme=dark)"/>
-\</p>
+\<p> \<img src="[https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,git,github,vscode\&theme=dark)"/> \</p>
 
 \<p>
+\<img src="[https://img.shields.io/badge/Scikit--learn-Machine%20Learning-orange?style=flat-square](https://img.shields.io/badge/Scikit--learn-Machine%20Learning-orange?style=flat-square)"/>
 \<img src="[https://img.shields.io/badge/ChromaDB-Vector%20Database-orange?style=flat-square](https://img.shields.io/badge/ChromaDB-Vector%20Database-orange?style=flat-square)"/>
 \<img src="[https://img.shields.io/badge/LlamaIndex-RAG-blue?style=flat-square](https://img.shields.io/badge/LlamaIndex-RAG-blue?style=flat-square)"/>
+\<img src="[https://img.shields.io/badge/SQLite-Database-003B57?style=flat-square&logo=sqlite](https://img.shields.io/badge/SQLite-Database-003B57?style=flat-square\&logo=sqlite)"/>
 \<img src="[https://img.shields.io/badge/REST%20APIs-Integration-6D28D9?style=flat-square](https://img.shields.io/badge/REST%20APIs-Integration-6D28D9?style=flat-square)"/>
 \<img src="[https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square\&logo=googlecolab\&logoColor=white)"/>
 \</p>
@@ -218,6 +204,7 @@ An IoT-based remote-controlled vehicle using NodeMCU ESP8266, Blynk integration,
 
 ```python
 class Yashwanth:
+
     role = "AI & ML Engineering Student"
 
     interests = [
