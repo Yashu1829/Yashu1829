@@ -185,6 +185,35 @@ Communication                ███████████░░░ 84%
 # 🚀 Featured Projects
 
 <details open>
+<summary><h2>⚖️ NyayaRakshak — AI-Powered Legal Intelligence Assistant</h2></summary>
+
+### 📖 Overview
+
+NyayaRakshak is an AI-powered legal assistance platform designed to help Indian citizens access and understand legal information through conversational AI and Retrieval-Augmented Generation (RAG), using a knowledge base focused on the Bharatiya Nyaya Sanhita (BNS) 2023.
+
+| Category | Details |
+|-----------|---------|
+| **Tech Stack** | Python, FastAPI, React |
+| **AI Architecture** | Retrieval-Augmented Generation (RAG) |
+| **Knowledge Retrieval** | ChromaDB Vector Database |
+| **RAG Framework** | LlamaIndex |
+| **LLM Integration** | OpenRouter |
+| **Legal Knowledge Base** | BNS 2023 Sections and Legal Procedures |
+| **Database** | SQLite |
+| **Repository** | [View NyayaRakshak](https://github.com/Yashu1829/NyayaRakshak) |
+
+### ✨ Highlights
+
+- ⚖️ Conversational access to Indian legal information.
+- 📚 Uses the BNS 2023 legal knowledge base.
+- 🔎 Retrieves relevant legal context using semantic search.
+- 🧠 Uses Retrieval-Augmented Generation (RAG) for context-grounded responses.
+- 📑 Provides relevant legal references with generated responses.
+- 🌐 Web-based interface for interacting with the AI assistant.
+
+</details>
+
+<details open>
 <summary><h2>🛡️ AI Cyber Shield — AI Powered Cyber Security Assistant</h2></summary>
 
 ### 📖 Overview
