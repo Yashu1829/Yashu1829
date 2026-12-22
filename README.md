@@ -1,198 +1,218 @@
 \<div align="center">
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=230&color=0:09090F,35:312E81,70:6D28D9,100\:A78BFA&text=YASHWANTH%20CHANDA&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%26%20MACHINE%20LEARNING%20%7C%20SOFTWARE%20DEVELOPMENT&descSize=15&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=230\&color=0:09090F,35:312E81,70:6D28D9,100\:A78BFA\&text=YASHWANTH%20CHANDA\&fontSize=46\&fontColor=FFFFFF\&fontAlignY=38\&desc=AI%20%26%20MACHINE%20LEARNING%20%7C%20SOFTWARE%20DEVELOPMENT\&descSize=15\&descAlignY=58\&animation=fadeIn)" />
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:6D28D9,100:8B5CF6&height=220&section=header&text=CHANDA%20YASHWANTH&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Machine%20Learning%20Engineer%20%7C%20Software%20Developer&descAlignY=58&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:312E81,50:6D28D9,100:8B5CF6\&height=220\&section=header\&text=CHANDA%20YASHWANTH\&fontSize=42\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38\&desc=AI%20%26%20Machine%20Learning%20Engineer%20%7C%20Software%20Developer\&descAlignY=58\&descSize=16)" width="100%"/>
+
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=800&lines=AI+%26+Machine+Learning+Student;Python+Developer;Generative+AI+%7C+RAG+%7C+NLP;Full+Stack+Application+Developer;Building+Practical+AI-Powered+Solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=A78BFA\&center=true\&vCenter=true\&width=800\&lines=AI+%26+Machine+Learning+Student;Python+Developer;Generative+AI+%7C+RAG+%7C+NLP;Full+Stack+Application+Developer;Building+Practical+AI-Powered+Solutions)" />
 
 \<br/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=750&lines=Building+Intelligent+Applications;Exploring+Generative+AI+%26+LLMs;Developing+RAG-Based+Systems;Turning+Ideas+Into+Real-World+Solutions](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=19\&duration=2800\&pause=900\&color=A78BFA\&center=true\&vCenter=true\&width=750\&lines=Building+Intelligent+Applications;Exploring+Generative+AI+%26+LLMs;Developing+RAG-Based+Systems;Turning+Ideas+Into+Real-World+Solutions)" />
+\<a href="[https://github.com/Yashu1829](https://github.com/Yashu1829)">\<img src="[https://img.shields.io/badge/GitHub-Yashu1829-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Yashu1829-181717?style=for-the-badge\&logo=github)"/>\</a>
+\<a href="[https://www.linkedin.com/in/chanda-yashwanth-341154281](https://www.linkedin.com/in/chanda-yashwanth-341154281)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)"/>\</a>
+\<a href="mailto\:chandayashu\@gmail.com">\<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>\</a>
+\<a href="[https://leetcode.com/u/Yashwanth418/](https://leetcode.com/u/Yashwanth418/)">\<img src="[https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)"/>\</a>
 
-\<br/>\<br/>
+\<br/>
 
-\<a href="[https://github.com/Yashu1829](https://github.com/Yashu1829)"> \<img src="[https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-18181B?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="[https://www.linkedin.com/in/chanda-yashwanth-341154281](https://www.linkedin.com/in/chanda-yashwanth-341154281)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a> \<a href="[https://leetcode.com/u/Yashwanth418/](https://leetcode.com/u/Yashwanth418/)"> \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)"/> \</a>
-
-\<br/>\<br/>
-
-\<img src="[https://komarev.com/ghpvc/?username=Yashu1829&style=flat-square&color=7C3AED&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=Yashu1829\&style=flat-square\&color=7C3AED\&label=PROFILE+VIEWS)"/>
+\<img src="[https://komarev.com/ghpvc/?username=Yashu1829&style=for-the-badge&color=7C3AED](https://komarev.com/ghpvc/?username=Yashu1829\&style=for-the-badge\&color=7C3AED)" alt="Profile Views"/>
 
 \</div>
 
 ---
 
-## `01` — About Me
+# 💫 About Me
 
-I'm an **Artificial Intelligence and Machine Learning engineering student** at New Horizon College of Engineering, Bengaluru.
+I am a **B.E. Artificial Intelligence and Machine Learning student** at New Horizon College of Engineering, Bengaluru, passionate about building intelligent applications and solving real-world problems through technology.
 
-I enjoy building intelligent applications that combine AI models, backend systems, APIs, and modern web technologies.
+My interests include Artificial Intelligence, Machine Learning, Generative AI, Natural Language Processing, and Full Stack Development.
 
-My primary interests are Generative AI, Retrieval-Augmented Generation, Machine Learning, Natural Language Processing, and Full Stack Development.
+I enjoy transforming ideas into practical applications by combining Python, AI models, APIs, databases, and modern web technologies.
 
-- 🎓 B.E. — Artificial Intelligence & Machine Learning
-- 🤖 Exploring Generative AI, LLMs and RAG architectures
-- 💻 Developing Python-based applications and APIs
-- 🌐 Building full-stack AI-powered solutions
-- 🔍 Interested in practical AI engineering and problem-solving
-- 🚀 Continuously learning and building real-world projects
+- 🎓 B.E. Artificial Intelligence & Machine Learning — NHCE
+- 📈 CGPA: **8.33/10**
+- 💻 Programming: Python, C, JavaScript, SQL
+- 🤖 Interested in Generative AI, RAG, NLP and Machine Learning
+- 🌐 Exploring Backend Development and Full Stack Engineering
+- 🚀 Building practical AI-powered projects
+- 🤝 Open to internships and software engineering opportunities
 
 ---
 
-## `02` — Technical Arsenal
+# 🛠️ Tech Stack
 
 ### Programming Languages
 
-\<p> \<img src="[https://skillicons.dev/icons?i=python,c,js,html,css,mysql&theme=dark](https://skillicons.dev/icons?i=python,c,js,html,css,mysql\&theme=dark)"/> \</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=python,c,js,html,css,mysql&theme=dark](https://skillicons.dev/icons?i=python,c,js,html,css,mysql\&theme=dark)"/>
+\</p>
 
 ### Frameworks & Development
 
-\<p> \<img src="[https://skillicons.dev/icons?i=react,django,flask,fastapi,nodejs&theme=dark](https://skillicons.dev/icons?i=react,django,flask,fastapi,nodejs\&theme=dark)"/> \</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=flask,django,react,fastapi,nodejs&theme=dark](https://skillicons.dev/icons?i=flask,django,react,fastapi,nodejs\&theme=dark)"/>
+\</p>
 
 ### AI / ML & Data Science
 
-\<p> \<img src="[https://img.shields.io/badge/Machine%20Learning-7C3AED?style=for-the-badge](https://img.shields.io/badge/Machine%20Learning-7C3AED?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Deep%20Learning-6D28D9?style=for-the-badge](https://img.shields.io/badge/Deep%20Learning-6D28D9?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Generative%20AI-8B5CF6?style=for-the-badge](https://img.shields.io/badge/Generative%20AI-8B5CF6?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/RAG-4338CA?style=for-the-badge](https://img.shields.io/badge/RAG-4338CA?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/NLP-5B21B6?style=for-the-badge](https://img.shields.io/badge/NLP-5B21B6?style=for-the-badge)"/> \</p>
-
-### Libraries, Databases & Tools
-
-\<p> \<img src="[https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,git,github,vscode\&theme=dark)"/> \</p>
-
 \<p>
-\<img src="[https://img.shields.io/badge/Scikit--learn-Machine%20Learning-orange?style=flat-square](https://img.shields.io/badge/Scikit--learn-Machine%20Learning-orange?style=flat-square)"/>
-\<img src="[https://img.shields.io/badge/ChromaDB-Vector%20Database-orange?style=flat-square](https://img.shields.io/badge/ChromaDB-Vector%20Database-orange?style=flat-square)"/>
-\<img src="[https://img.shields.io/badge/LlamaIndex-RAG-blue?style=flat-square](https://img.shields.io/badge/LlamaIndex-RAG-blue?style=flat-square)"/>
-\<img src="[https://img.shields.io/badge/SQLite-Database-003B57?style=flat-square&logo=sqlite](https://img.shields.io/badge/SQLite-Database-003B57?style=flat-square\&logo=sqlite)"/>
-\<img src="[https://img.shields.io/badge/REST%20APIs-Integration-6D28D9?style=flat-square](https://img.shields.io/badge/REST%20APIs-Integration-6D28D9?style=flat-square)"/>
-\<img src="[https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square\&logo=googlecolab\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Machine%20Learning-7C3AED?style=for-the-badge](https://img.shields.io/badge/Machine%20Learning-7C3AED?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/Deep%20Learning-4F46E5?style=for-the-badge](https://img.shields.io/badge/Deep%20Learning-4F46E5?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/NLP-6D28D9?style=for-the-badge](https://img.shields.io/badge/NLP-6D28D9?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/Generative%20AI-8B5CF6?style=for-the-badge](https://img.shields.io/badge/Generative%20AI-8B5CF6?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/RAG-4338CA?style=for-the-badge](https://img.shields.io/badge/RAG-4338CA?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/Computer%20Vision-5B21B6?style=for-the-badge](https://img.shields.io/badge/Computer%20Vision-5B21B6?style=for-the-badge)"/>
 \</p>
 
+### Libraries & Tools
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=tensorflow,sklearn,opencv,pytorch,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=tensorflow,sklearn,opencv,pytorch,git,github,vscode\&theme=dark)"/>
+\</p>
+
+**Other Technologies:** Pandas • NumPy • ChromaDB • LlamaIndex • REST APIs • SQLite • Google Colab
+
 ---
 
-## `03` — Featured Engineering Projects
+# 🧠 AI / ML Expertise
 
-\<div align="center">
+| Domain                         | Technologies / Concepts                       |
+| ------------------------------ | --------------------------------------------- |
+| Machine Learning               | Scikit-learn, Classification, Regression      |
+| Deep Learning                  | Neural Networks, CNN                          |
+| Generative AI                  | LLMs, Prompt Engineering, API Integration     |
+| Retrieval-Augmented Generation | Embeddings, Chunking, Vector Search, ChromaDB |
+| Natural Language Processing    | Text Processing, NLP                          |
+| Computer Vision                | OpenCV, Image Processing                      |
+| Backend Development            | Flask, Django, FastAPI, REST APIs             |
 
-### ⚖️ NyayaRakshak
+---
 
-**AI-Powered Legal Intelligence System**
+# 🚀 Featured Projects
 
-\<a href="[https://github.com/Yashu1829/NyayaRakshak](https://github.com/Yashu1829/NyayaRakshak)">
-\<img src="[https://img.shields.io/badge/EXPLORE%20PROJECT-6D28D9?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE%20PROJECT-6D28D9?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
+### 1. NyayaRakshak — AI-Powered Legal Intelligence System
 
-\</div>
+\<details> \<summary>\<b>View Project Details\</b>\</summary>
 
-An AI-powered legal assistance platform designed to make Indian legal information more accessible through conversational AI and Retrieval-Augmented Generation.
+An AI-powered legal information assistant designed to help Indian citizens understand legal provisions and access relevant legal information through natural-language queries.
 
-**Core Capabilities**
+**Key Features**
 
-- Legal question answering based on BNS 2023.
-- Retrieval-Augmented Generation architecture.
-- Semantic search using ChromaDB.
-- LlamaIndex-based retrieval pipeline.
+- Retrieval-Augmented Generation for legal question answering.
+- Legal knowledge base using BNS 2023 and Indian Supreme Court judgments.
+- Semantic retrieval using ChromaDB.
+- LlamaIndex-based RAG orchestration.
 - LLM integration through OpenRouter.
-- Legal source references and contextual responses.
-- User authentication and conversation management.
+- React frontend and FastAPI backend.
+- User authentication and conversation history.
+- Relevant legal source references.
 
-**Technology Stack**
+| Category   | Details                                                   |
+| ---------- | --------------------------------------------------------- |
+| Stack      | Python, React, FastAPI, LlamaIndex                        |
+| AI         | RAG, LLMs, Embeddings                                     |
+| Database   | ChromaDB, SQLite                                          |
+| API        | OpenRouter                                                |
+| Repository | [NyayaRakshak](https://github.com/Yashu1829/NyayaRakshak) |
 
-`Python` `React` `FastAPI` `LlamaIndex` `ChromaDB` `OpenRouter` `SQLite`
+\</details>
 
----
+### 2. AI Cyber Shield — AI-Powered Cybersecurity Assistant
 
-\<div align="center">
+\<details>
+\<summary>\<b>View Project Details\</b>\</summary>
 
-### 🛡️ AI Cyber Shield
+An AI-powered cybersecurity application designed to improve online safety by identifying potential phishing attempts, malicious URLs, and weak passwords.
 
-**AI-Powered Cybersecurity Assistant**
-
-\</div>
-
-A cybersecurity application designed to help users identify potential online threats and improve digital safety.
-
-**Core Capabilities**
+**Key Features**
 
 - Phishing detection.
 - Malicious URL analysis.
 - Password strength analysis.
 - AI-powered cybersecurity assistant.
-- User authentication and account management.
+- Flask-based web application.
+- User authentication and SQLite integration.
 
-**Technology Stack**
+| Category | Details                              |
+| -------- | ------------------------------------ |
+| Stack    | Python, Flask, HTML, CSS, JavaScript |
+| AI       | NLP, AI API Integration              |
+| Database | SQLite                               |
+| Focus    | Cybersecurity                        |
 
-`Python` `Flask` `Google Gemini` `SQLite` `HTML` `CSS` `JavaScript`
+\</details>
 
----
+### 3. AI Trip Advisor — Smart Travel Planner
 
-\<div align="center">
+\<details> \<summary>\<b>View Project Details\</b>\</summary>
 
-### ✈️ AI Trip Advisor
+An AI-powered travel planning application that generates personalized itineraries based on user preferences, budget, travel dates, and destination.
 
-**Intelligent Travel Planning Application**
+**Key Features**
 
-\</div>
-
-An AI-powered travel planning application that generates personalized travel itineraries based on destinations, budgets, duration, and user preferences.
-
-**Core Capabilities**
-
-- Personalized itinerary generation.
+- Personalized travel itinerary generation.
 - Day-wise travel recommendations.
-- Budget-based trip planning.
-- AI-generated travel suggestions.
-- User registration and dashboard.
+- Budget-based planning.
+- AI integration using Gemini/OpenAI.
+- User registration and login.
+- Dashboard for managing travel plans.
 
-**Technology Stack**
+| Category | Details                               |
+| -------- | ------------------------------------- |
+| Stack    | Python, Django, HTML, CSS, JavaScript |
+| AI       | Google Gemini, LLM APIs               |
+| Database | SQLite                                |
+| Focus    | AI-Based Travel Planning              |
 
-`Python` `Django` `Google Gemini` `SQLite` `HTML` `CSS` `JavaScript`
+\</details>
+
+### 4. EV Charging Data Analysis
+
+\<details>
+\<summary>\<b>View Project Details\</b>\</summary>
+
+A predictive analytics project focused on analyzing electric vehicle charging adoption using machine learning techniques.
+
+**Key Features**
+
+- Data preprocessing and analysis.
+- Exploratory data analysis.
+- Gradient Boosting Regressor.
+- Predictive analytics.
+
+| Category  | Details                     |
+| --------- | --------------------------- |
+| Stack     | Python                      |
+| Libraries | Pandas, NumPy, Scikit-learn |
+| Algorithm | Gradient Boosting Regressor |
+| Focus     | Predictive Analytics        |
+
+\</details>
+
+### 5. Bluetooth-Controlled RC Car Using ESP8266
+
+\<details>
+\<summary>\<b>View Project Details\</b>\</summary>
+
+An IoT-based remote-controlled car using NodeMCU ESP8266 with Bluetooth-enabled control through the Blynk IoT application.
+
+**Key Features**
+
+- Wireless vehicle control.
+- Ultrasonic obstacle detection.
+- Motor driver integration.
+- Real-time movement control.
+
+| Category | Details                  |
+| -------- | ------------------------ |
+| Hardware | NodeMCU ESP8266          |
+| Platform | Blynk IoT                |
+| Sensors  | Ultrasonic Sensor        |
+| Focus    | IoT and Embedded Systems |
+
+\</details>
 
 ---
 
-\<div align="center">
-
-### 📊 EV Charging Data Analysis
-
-**Machine Learning & Predictive Analytics**
-
-\</div>
-
-A machine learning project focused on analyzing electric vehicle charging adoption and applying predictive modelling techniques.
-
-**Technology Stack**
-
-`Python` `Pandas` `NumPy` `Scikit-learn` `Gradient Boosting`
-
----
-
-\<div align="center">
-
-### 🚗 Bluetooth-Controlled RC Car
-
-**IoT & Embedded Systems**
-
-\</div>
-
-An IoT-based remote-controlled vehicle using NodeMCU ESP8266, Blynk integration, and ultrasonic obstacle detection.
-
-**Technology Stack**
-
-`ESP8266` `Blynk IoT` `Ultrasonic Sensor` `Motor Driver`
-
----
-
-## `04` — GitHub Analytics
-
-\<div align="center">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Yashu1829&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6](https://github-readme-stats.vercel.app/api?username=Yashu1829\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=A78BFA\&icon_color=8B5CF6)"/>
-
-\<img width="49%" src="[https://github-readme-streak-stats.herokuapp.com/?user=Yashu1829&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA](https://github-readme-streak-stats.herokuapp.com/?user=Yashu1829\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=8B5CF6\&fire=A78BFA\&currStreakLabel=A78BFA)"/>
-
-\<br/>\<br/>
-
-\<img width="55%" src="[https://github-profile-trophy.vercel.app/?username=Yashu1829&theme=discord&no-frame=true&no-bg=true&margin-w=8&row=1&column=6](https://github-profile-trophy.vercel.app/?username=Yashu1829\&theme=discord\&no-frame=true\&no-bg=true\&margin-w=8\&row=1\&column=6)"/>
-
-\</div>
-
----
-
-## `05` — Certifications
+# 📜 Certifications
 
 - Cisco Networking Academy — JavaScript
 - IBM Cognitive Class — Python for Data Science
@@ -200,55 +220,99 @@ An IoT-based remote-controlled vehicle using NodeMCU ESP8266, Blynk integration,
 
 ---
 
-## `06` — Beyond the Code
+# 💻 Coding Profiles
 
-```python
-class Yashwanth:
+\<div align="center">
 
-    role = "AI & ML Engineering Student"
+\<a href="[https://leetcode.com/u/Yashwanth418/](https://leetcode.com/u/Yashwanth418/)"> \<img src="[https://img.shields.io/badge/LeetCode-Yashwanth418-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-Yashwanth418-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)"/> \</a>
 
-    interests = [
-        "Generative AI",
-        "Machine Learning",
-        "RAG & LLM Applications",
-        "Backend Engineering",
-        "Problem Solving"
-    ]
+\<a href="[https://github.com/Yashu1829](https://github.com/Yashu1829)"> \<img src="[https://img.shields.io/badge/GitHub-Yashu1829-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Yashu1829-181717?style=for-the-badge\&logo=github)"/> \</a>
 
-    mindset = "Learn. Build. Improve. Repeat."
+\</div>
 
-    def current_goal(self):
-        return "Build impactful technology"
+---
+
+# 📊 GitHub Analytics
+
+\<div align="center">
+
+\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=Yashu1829&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Yashu1829\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)"/>
+
+\<img height="170" src="[https://github-readme-streak-stats.herokuapp.com/?user=Yashu1829&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Yashu1829\&theme=tokyonight\&hide_border=true)"/>
+
+\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Yashu1829&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Yashu1829\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
+
+\</div>
+
+---
+
+# 🏆 GitHub Trophies
+
+\<div align="center">
+
+\<img src="[https://github-profile-trophy.vercel.app/?username=Yashu1829&theme=tokyonight&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=Yashu1829\&theme=tokyonight\&no-frame=true\&row=1\&column=6)"/>
+
+\</div>
+
+---
+
+# 📈 Contribution Activity
+
+\<div align="center">
+
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Yashu1829&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Yashu1829\&theme=tokyo-night\&hide_border=true)"/>
+
+\</div>
+
+---
+
+# 🎯 Current Focus
+
+```yaml
+Learning:
+  - Advanced Machine Learning
+  - Generative AI and RAG
+  - Backend Development
+  - Data Structures and Algorithms
+
+Building:
+  - AI-powered applications
+  - Intelligent web applications
+  - Real-world software projects
+
+Exploring:
+  - LLM Applications
+  - AI Engineering
+  - Software Engineering
+
+Open_To:
+  - Internships
+  - Entry-Level Software Roles
+  - AI/ML Opportunities
 ```
 
 ---
 
-## `07` — Let's Connect
+# 📫 Connect With Me
 
 \<div align="center">
 
-Interested in AI, software development, or collaborating on innovative projects?
+\<a href="mailto\:chandayashu\@gmail.com"> \<img src="[https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
 
-Let's connect.
+\<a href="[https://www.linkedin.com/in/chanda-yashwanth-341154281](https://www.linkedin.com/in/chanda-yashwanth-341154281)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
 
-\<br/>
+\<a href="[https://github.com/Yashu1829](https://github.com/Yashu1829)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)"/> \</a>
 
-\<a href="[https://github.com/Yashu1829](https://github.com/Yashu1829)">
-\<img src="[https://img.shields.io/badge/GitHub-Follow_Me-18181B?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow_Me-18181B?style=for-the-badge\&logo=github)"/>
-\</a>
+\<a href="[https://leetcode.com/u/Yashwanth418/](https://leetcode.com/u/Yashwanth418/)"> \<img src="[https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge\&logo=leetcode)"/> \</a>
 
-\<a href="[https://www.linkedin.com/in/chanda-yashwanth-341154281](https://www.linkedin.com/in/chanda-yashwanth-341154281)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)"/>
-\</a>
+\</div>
 
-\<a href="[https://leetcode.com/u/Yashwanth418/](https://leetcode.com/u/Yashwanth418/)">
-\<img src="[https://img.shields.io/badge/LeetCode-Explore-FFA116?style=for-the-badge&logo=leetcode](https://img.shields.io/badge/LeetCode-Explore-FFA116?style=for-the-badge\&logo=leetcode)"/>
-\</a>
+---
 
-\<br/>\<br/>
+\<div align="center">
 
-**"Engineering ideas into intelligent solutions."**
+### "Keep Learning. Keep Building. Keep Growing."
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:09090F,35:312E81,70:6D28D9,100\:A78BFA&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:09090F,35:312E81,70:6D28D9,100\:A78BFA\&height=120\&section=footer)"/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:6D28D9,100:8B5CF6&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:312E81,50:6D28D9,100:8B5CF6\&height=120\&section=footer)"/>
 
 \</div>
